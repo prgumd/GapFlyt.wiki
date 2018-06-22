@@ -1,10 +1,10 @@
-Welcome to the GapFlyt wiki!
+Welcome to the **GapFlyt** wiki!
 [[GapFlytTeaser.png]]
 
-**
-[Bebop 2 Custom Firmware](Bebop2CustomFirmware)
-[Mounting Nvidia Jetson TX2](MountingTX2)
-[Nvidia TX2 Setup](TX2Setup)
-[Algorithm](Code)
+*** 
+1. [Bebop 2 Custom Firmware](Bebop2CustomFirmware)
+2. [Mounting Nvidia Jetson TX2](MountingTX2)
+3. [Nvidia TX2 Setup](TX2Setup)
+4. [Algorithm](Code)
 
 
