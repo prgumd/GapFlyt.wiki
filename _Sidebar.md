@@ -1,9 +1,8 @@
 [Home](home)<br>
-[Perception](Perception)<br>
-[Controls](Controls)<br>
-[Planning](Planning)<br>
-[Simulation](Simulation)<br>
-[Education](Education)<br>
-[Hardware](Hardware)<br>
+[Bebop 2 Custom Firmware](Bebop2CustomFirmware)
+[Mounting Nvidia Jetson TX2](MountingTX2)
+[Nvidia TX2 Setup](TX2Setup)
+[Algorithm](Code)
+
 
 
