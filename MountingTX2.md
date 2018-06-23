@@ -35,9 +35,8 @@ Danger: Pay careful attention to following instructions as these modifications c
 [[img/9.jpg]]
 
 10. 
-Top View           |  Side View
-:-----------------:|:-------------------------:
-[[img/10.jpg]]     |  [[img/11.jpg]]
+<img src="img/10.jpg" width="200"><img src="img/11.jpg" width="200">
+
 [[img/10.jpg]]
 [[img/11.jpg]]
 [[img/12.jpg]]
