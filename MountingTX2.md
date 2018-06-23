@@ -40,7 +40,8 @@ Danger: Pay careful attention to following instructions as these modifications c
 11. Connect TX2 to [Orbitty Board](http://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/): 
 <img src="img/11.jpg" width="400">
 
-12. Connected module is shown below:<br>
+12. Connected module is shown below:
+
 <img src="img/12.jpg" width="300"> <img src="img/13.jpg" width="300"> 
 
 
