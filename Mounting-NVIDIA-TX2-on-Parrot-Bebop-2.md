@@ -1,4 +1,6 @@
 [[/img/1.jpg]]
+![](https://github.com/prgumd/GapFlyt.wiki.git/img/1.jpg)
+
 
 [[img/2.jpg]]
 
