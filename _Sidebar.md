@@ -1,12 +1,12 @@
 [Home](home)<br>
 
-[Bebop 2 Custom Firmware](Bebop2CustomFirmware)
+1. Hardware Setup
+* [Mounting Nvidia Jetson TX2](MountingTX2)<br>
 
-[Mounting Nvidia Jetson TX2](MountingTX2)
-
-[Nvidia TX2 Setup](TX2Setup)
-
-[Code](https://github.com/prgumd/GapFlyt/tree/master/Code)
+2. Software:
+* [Bebop 2 Custom Firmware](Bebop2CustomFirmware)<br>
+* [Nvidia TX2 Setup](TX2Setup)<br>
+* [Code](https://github.com/prgumd/GapFlyt/tree/master/Code)
 
 
 
