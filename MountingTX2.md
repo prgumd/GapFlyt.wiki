@@ -33,6 +33,11 @@ Danger: Pay careful attention to following instructions as these modifications c
 
 9. Removing the heat sink
 [[img/9.jpg]]
+
+10. 
+Top View                   |  Side View
+:-------------------------:|:-------------------------:
+[[img/10.jpg]]             |  [[img/11.jpg]]
 [[img/10.jpg]]
 [[img/11.jpg]]
 [[img/12.jpg]]
