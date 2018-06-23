@@ -40,7 +40,8 @@ Danger: Pay careful attention to following instructions as these modifications c
 11. Connect TX2 to [Orbitty Board](http://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/): 
 <img src="img/11.jpg" width="400">
 
-12. <img src="img/12.jpg" width="250"> <img src="img/13.jpg" width="250"> 
+12. Connected module is shown below:
+<img src="img/12.jpg" width="300"> <img src="img/13.jpg" width="300"> 
 
 
 13. Attach a tiny 3D printed shield and stick it on the edge (front) of the Bebop 2 Battery.
@@ -56,10 +57,10 @@ Danger: Pay careful attention to following instructions as these modifications c
 16. Tie the loose cable safely to the drone:
 [[img/23.jpg]]
 
-16. Now safely turn on the TX2.
+17. Now safely turn on the TX2.
 [[img/22.jpg]]
 
-17. Turn on Bebop 2 using the standard power button.
+18. Turn on Bebop 2 using the standard power button.
 <img src="img/20.jpg" width="250"> 
 <img src="img/24.jpg" width="250"> 
 ***
