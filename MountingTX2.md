@@ -1,2 +1,2 @@
-[[1.jpg]]
+[[1.png]]
 [[GapFlytTeaser.png]]
