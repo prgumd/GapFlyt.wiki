@@ -25,6 +25,11 @@ Danger: Pay careful attention to following instructions as these modifications c
 6. Make sure the wire is long enough so that it can reach the power inlet port of TX2.
 [[img/6.jpg]]
 
+```
+Put back GPS (don't forget to clip back the flex) and the nose.
+Isolate the end of the wires with duct tape because we need to 
+reconnect the battery on the drone temporarily.
+```
 7. Now, in the **TX2 development board**, first take out the active heat sink/fan power.
 [[img/7.jpg]]
 
