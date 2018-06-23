@@ -52,7 +52,7 @@ Danger: Pay careful attention to following instructions as these modifications c
 <img src="img/15.jpg" width="200"><img src="img/16.jpg" width="200"><img src="img/17.jpg" width="200">   
 
 15. Do not connect the Bebop 2 battery to the Bebop 2 yet. Make sure the battery sits on the drone but there is no power connection. Connect the positive and the negative terminal from Bebop 2 to the TX2 input terminal. <br>
-<img src="img/18.jpg" width="350"> <img src="img/21.jpg" width="250"> 
+<img src="img/18.jpg" width="400"> <img src="img/21.jpg" width="250"> 
 
 <img src="img/22.jpg"> 
 
