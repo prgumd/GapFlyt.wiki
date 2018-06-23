@@ -34,21 +34,32 @@ Danger: Pay careful attention to following instructions as these modifications c
 9. Removing the heat sink
 [[img/9.jpg]]
 
-10. 
-<img src="img/10.jpg" width="200"><img src="img/11.jpg" width="200">
+10. Heat sink and TX2 are separately shown:
+<img src="img/10.jpg" width="400">
 
-[[img/10.jpg]]
-[[img/11.jpg]]
-[[img/12.jpg]]
-[[img/13.jpg]]
+11. Connect TX2 to [Orbitty Board](http://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/): 
+<img src="img/11.jpg" width="400">
+
+12. <img src="img/12.jpg" width="250"> <img src="img/13.jpg" width="250"> 
+
+
+13. Attach a tiny 3D printed shield and stick it on the edge (front) of the Bebop 2 Battery.
 [[img/14.jpg]]
-[[img/15.jpg]]
-[[img/16.jpg]]
-[[img/17.jpg]]
-[[img/18.jpg]]
-[[img/19.jpg]]
-[[img/20.jpg]]
-[[img/21.jpg]]
-[[img/22.jpg]]
+
+14. Screw in the TX2+Orbitty board ot the 3D printed shield.
+<img src="img/15.jpg" width="200"><img src="img/16.jpg" width="200"><img src="img/17.jpg" width="200">   
+
+15. Do not connect the Bebop 2 battery to the Bebop 2 yet. Make sure the battery sits on the drone but there is no power connection. Connect the positive and the negative terminal from Bebop 2 to the TX2 input terminal.
+<img src="img/18.jpg" width="250"> <img src="img/21.jpg" width="250"> 
+<img src="img/22.jpg" width="250"> 
+
+16. Tie the loose cable safely to the drone:
 [[img/23.jpg]]
-[[img/24.jpg]]
+
+16. Now safely turn on the TX2.
+[[img/22.jpg]]
+
+17. Turn on Bebop 2 using the standard power button.
+<img src="img/20.jpg" width="250"> 
+<img src="img/24.jpg" width="250"> 
+***
