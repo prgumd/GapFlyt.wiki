@@ -12,5 +12,10 @@ You need to setup the following things to run the code:
 1. PC with `Ubuntu 16.04`, `ROS Kinetic`, `OpenCV 3.3.0`, `CUDA 8.0`, `Tensorflow GPU >= 1.4`, `Matlab >= R2017b` with the [following](https://github.com/prgumd/GapFlyt/blob/master/Code/Toolboxes.txt) toolboxes and a WiFi module (We use [this TP Link](https://www.amazon.com/TP-Link-TL-WN722N-Wireless-network-Adapter/dp/B00UZRVY12?th=1) WiFi module).
 2. Bebop2 with the firmware version `4.0.6`.
 3. Clone and setup the `bebop_autonomy` from [here](http://bebop-autonomy.readthedocs.io/en/latest/).
-4. 
+4. Clone the repository for our TensorFlow based `modified FlowNet2` from [here]().
+5. Modify the paths in these codes before you run. 
+In the code `ComputeFlowWrapper.m` change the path on the line 14 to point to the shell script. Note that due to a bug in the system command in MATLAB you'll need to use the full path. Change the following line:
+`system('gnome-terminal -x /home/chahatdeep/WindowDetectionWithControlApril05/RunFlowNet2.sh & exit');' to 
+'system('gnome-terminal -x YOURFULLPATHTO RunFlowNet2.sh & exit');'.
+6. 
 
