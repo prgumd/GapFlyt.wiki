@@ -1,6 +1,6 @@
 The code was developed and tested in MATLAB R2017b with the [following](https://github.com/prgumd/GapFlyt/blob/master/Code/Toolboxes.txt) toolboxes on a PC with an NVIDIA Titan Xp GPU, 64GB of RAM and an i7 processor running Ubuntu 16.04.
 
-Note that the GPU is needed to run FlowNet2 as the tensorflow variant of the FlowNet2 is easier to use and needs cuda to run the pre-processing code. 
+Note that the GPU is needed to run FlowNet2 as the sensor flow variant of the FlowNet2 is easier to use and needs cuda to run the pre-processing code. 
 
 The release version of the code differs from the final version of the code used for experiments in the paper in the following ways:
 1. Uses FlowNet2 based on Tensorflow: This is easier to setup and run.
@@ -18,5 +18,9 @@ You need to setup the following things to run the code:
 `system('gnome-terminal -x YOURFULLPATHTO RunFlowNet2.sh & exit');`.
 
 To run the code:
-1. 
+1. Connect the PC to Bebop 2 Wifi.
+2. Run `roscore` on a terminal window.
+3. Launch the `bebop_autonomy` ROS node by running `roslaunch bebop_driver bebop_node.launch` on a different terminal window.
+4. Turn off camera stabilization by running the following command `./video_stabil.sh`.
+
 
