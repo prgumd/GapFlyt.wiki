@@ -16,5 +16,7 @@ You need to setup the following things to run the code:
 5. In the code `ComputeFlowWrapper.m` change the path on the line 14 to point to the shell script. Note that due to a bug in the system command in MATLAB you'll need to use the full path. Change the following line:
 `system('gnome-terminal -x /home/chahatdeep/WindowDetectionWithControlApril05/RunFlowNet2.sh & exit');` to 
 `system('gnome-terminal -x YOURFULLPATHTO RunFlowNet2.sh & exit');`.
-6. 
+
+To run the code:
+1. 
 
