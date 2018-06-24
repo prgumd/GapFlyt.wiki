@@ -13,8 +13,7 @@ You need to setup the following things to run the code:
 2. Bebop2 with the firmware version `4.0.6`.
 3. Clone and setup the `bebop_autonomy` from [here](http://bebop-autonomy.readthedocs.io/en/latest/).
 4. Clone the repository for our TensorFlow based `modified FlowNet2` from [here]().
-5. Modify the paths in these codes before you run. 
-In the code `ComputeFlowWrapper.m` change the path on the line 14 to point to the shell script. Note that due to a bug in the system command in MATLAB you'll need to use the full path. Change the following line:
+5. In the code `ComputeFlowWrapper.m` change the path on the line 14 to point to the shell script. Note that due to a bug in the system command in MATLAB you'll need to use the full path. Change the following line:
 `system('gnome-terminal -x /home/chahatdeep/WindowDetectionWithControlApril05/RunFlowNet2.sh & exit');` to 
 `system('gnome-terminal -x YOURFULLPATHTO RunFlowNet2.sh & exit');`.
 6. 
