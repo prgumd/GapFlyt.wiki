@@ -17,6 +17,6 @@ You need to setup the following things to run the code:
 `system('gnome-terminal -x /home/chahatdeep/WindowDetectionWithControlApril05/RunFlowNet2.sh & exit');` to 
 `system('gnome-terminal -x YOURFULLPATHTO RunFlowNet2.sh & exit');`.
 
-To run the code: <br>
+To run the code:
 1. 
 
