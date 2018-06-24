@@ -6,7 +6,7 @@
 **2. Software:**
 * [Bebop 2 Custom Firmware](Bebop2CustomFirmware)<br>
 * [Nvidia TX2 Setup](TX2Setup)<br>
-* [Code](https://github.com/prgumd/GapFlyt/tree/master/Code)
+* [Code](Code)
 
 
 
