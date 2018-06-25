@@ -3,7 +3,6 @@ Welcome to the **GapFlyt** wiki!
 
 *** 
 1. [Bebop 2 Custom Firmware](Bebop2CustomFirmware)
-2. [Nvidia TX2 Setup](TX2Setup)
-3. [Code](Code)
+2. [Code](Code)
 
 
