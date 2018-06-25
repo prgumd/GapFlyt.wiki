@@ -1,6 +1,6 @@
 The code was developed and tested in MATLAB R2017b with the [following](https://github.com/prgumd/GapFlyt/blob/master/Code/Toolboxes.txt) toolboxes on a PC with an NVIDIA Titan Xp GPU, 64GB of RAM and an i7 processor running Ubuntu 16.04.
 
-Note that the GPU is needed to run FlowNet2 as the TensorFlow variant of the FlowNet2 is easier to use and needs cuda to run the pre-processing code. 
+Note that the GPU is needed to run FlowNet2 as the TensorFlow variant of the FlowNet2 as it is easier to use and needs cuda to run the pre-processing code. 
 
 The release version of the code differs from the final version of the code used for experiments in the paper in the following ways:
 1. Uses FlowNet2 based on Tensorflow: This is easier to setup and run.
