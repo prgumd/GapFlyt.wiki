@@ -2,7 +2,7 @@ The code was developed and tested in MATLAB R2017b with the [following](https://
 
 Note that the GPU is needed to run FlowNet2 as the TensorFlow variant of the FlowNet2 as it is easier to use and needs cuda to run the pre-processing code. 
 
-The release version of the code differs from the final version of the code used for experiments in the paper in the following ways:
+The release version of the code differs from the development version of the code used for experiments in the paper in the following ways:
 1. Uses FlowNet2 based on Tensorflow: This is easier to setup and run.
 2. Uses MATLAB code: Easier to debug and not much slower than the python code.
 3. Uses a simple proportional controller: A simple proportional controller provides equivalent performance to a well-tuned PID controller.
